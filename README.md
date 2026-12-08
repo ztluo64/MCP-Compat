@@ -180,7 +180,7 @@ CUDA_VISIBLE_DEVICES=0 python -m tri_view_compat.train_triview \
   --num_workers 8 \
   --lr 1e-3 \
   --weight_decay 1e-4 \
-  --dropout 0.2 \
+  --dropout 0.1 \
   --no_geo \
   --seed 777
 ```
@@ -365,7 +365,7 @@ The final fusion threshold is selected independently on the full validation set 
 | Latent | 0.34 | 75.27 | 74.97 | 72.25 | 77.70 | **84.15** |
 | **MCP-Compat** | **0.37** | **75.99** | **75.82** | **73.80** | **77.84** | 84.05 |
 
-All prior-based variants use `lambda_prior = 0.2`. The reported MCP-Base checkpoint uses dropout 0.2; prior-based variants use dropout 0.1.
+All prior-based variants use `lambda_prior = 0.2`. MCP-Base and prior-based variants both use dropout 0.1, matching the submitted manuscript and recorded checkpoint configuration.
 
 ## Reproducibility Notes
 
