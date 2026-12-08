@@ -12,7 +12,7 @@ class CLIPTriViewBaseline(nn.Module):
         geo_dim=10,
         geo_hidden=128,
         fusion_hidden=512,
-        dropout=0.2,
+        dropout=0.1,
         use_full=True,
         use_crop=True,
         use_masked=True,

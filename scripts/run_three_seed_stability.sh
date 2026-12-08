@@ -39,7 +39,7 @@ run_base() {
           --num_workers 8 \
           --lr 1e-3 \
           --weight_decay 1e-4 \
-          --dropout 0.2 \
+          --dropout 0.1 \
           --no_geo \
           --seed "$seed"
 
